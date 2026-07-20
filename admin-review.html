@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin · คิวตรวจเนื้อหา</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="canvas" data-page="admin-review.html">
+<main class="stage stage-d">
+  <div class="frame d" data-screen-label="Admin Review Queue">
+
+  <div style="display:flex;height:100%;">
+    <!-- sidebar -->
+    <div style="width:230px;background:var(--ink);color:#e9e5dc;padding:22px 16px;flex-shrink:0;">
+      <div class="logo" style="color:#fff;font-size:17px;margin:0 8px 26px;"><span class="mark" style="background:var(--accent)"><svg class="brandmark" viewBox="0 0 100 100"><use href="#i-logo"/></svg></span> ลองสอบ<span class="wm-dot">.</span> <span class="tiny" style="color:#8a857b;font-weight:400;">Admin</span></div>
+      <div style="display:flex;flex-direction:column;gap:3px;font-size:14px;">
+        <div class="row gap10" style="padding:10px 12px;border-radius:9px;color:#b3aea3;"><svg class="ic" style="width:17px;height:17px"><use href="#i-chart"/></svg>Dashboard</div>
+        <div class="row gap10" style="padding:10px 12px;border-radius:9px;background:#3a3833;color:#fff;font-weight:500;"><svg class="ic" style="width:17px;height:17px"><use href="#i-list"/></svg>Review Queue <span class="badge b-accent" style="margin-left:auto;">14</span></div>
+        <div class="row gap10" style="padding:10px 12px;border-radius:9px;color:#b3aea3;"><svg class="ic" style="width:17px;height:17px"><use href="#i-book"/></svg>Topics</div>
+        <div class="row gap10" style="padding:10px 12px;border-radius:9px;color:#b3aea3;"><svg class="ic" style="width:17px;height:17px"><use href="#i-layers"/></svg>Bundles</div>
+        <div class="row gap10" style="padding:10px 12px;border-radius:9px;color:#b3aea3;"><svg class="ic" style="width:17px;height:17px"><use href="#i-cart"/></svg>คำสั่งซื้อ</div>
+        <div class="row gap10" style="padding:10px 12px;border-radius:9px;color:#b3aea3;"><svg class="ic" style="width:17px;height:17px"><use href="#i-refresh"/></svg>คืนเงิน</div>
+        <div class="row gap10" style="padding:10px 12px;border-radius:9px;color:#b3aea3;"><svg class="ic" style="width:17px;height:17px"><use href="#i-user"/></svg>สมาชิก</div>
+      </div>
+    </div>
+    <!-- main -->
+    <div style="flex:1;display:flex;flex-direction:column;min-width:0;">
+      <div style="padding:22px 28px;border-bottom:1px solid var(--border);" class="row between">
+        <div><h3 style="font-size:20px;font-weight:600;">คิวตรวจเนื้อหา</h3><p class="tiny muted" style="margin-top:2px;">Content Producer ส่งงานเข้ามาแล้ว 14 รายการ · เผยแพร่เองไม่ได้</p></div>
+        <div class="row gap10"><div class="searchbar" style="padding:9px 14px;width:240px;"><svg class="ic"><use href="#i-search"/></svg><input placeholder="ค้นหางาน"></div></div>
+      </div>
+      <div style="display:flex;flex:1;min-height:0;">
+        <div style="flex:1.5;padding:18px 28px;border-right:1px solid var(--border);">
+          <div class="chips" style="margin-bottom:16px;"><span class="chip active">รอตรวจ (14)</span><span class="chip">อนุมัติแล้ว</span><span class="chip">เผยแพร่แล้ว</span><span class="chip">ตีกลับ</span></div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <div class="card" style="padding:14px 16px;border-color:var(--accent);">
+              <div class="row between"><div class="row gap10"><span class="badge b-warn">กฎหมาย</span><span class="small" style="font-weight:600;">พ.ร.บ. ความรับผิดทางละเมิดฯ — บทที่ 2</span></div><span class="badge b-accent">pending_review</span></div>
+              <div class="tiny muted" style="margin-top:8px;">ผู้ผลิต: สมชาย ก. · v.2569.1 (draft) · ส่งเมื่อ 2 ชม.ก่อน · <b style="color:var(--danger)">AI-assisted</b></div>
+            </div>
+            <div class="card" style="padding:14px 16px;">
+              <div class="row between"><div class="row gap10"><span class="badge b-neutral">ก.พ.</span><span class="small" style="font-weight:600;">อนุกรม — ชุดข้อสอบเพิ่ม 20 ข้อ</span></div><span class="badge b-accent">pending_review</span></div>
+              <div class="tiny muted" style="margin-top:8px;">ผู้ผลิต: อารยา ท. · v.2569.2 (draft) · ส่งเมื่อ 5 ชม.ก่อน · Imported</div>
+            </div>
+            <div class="card" style="padding:14px 16px;">
+              <div class="row between"><div class="row gap10"><span class="badge b-neutral">ท้องถิ่น</span><span class="small" style="font-weight:600;">ภารกิจ อปท. — ปรับปรุงเนื้อหา</span></div><span class="badge b-accent">pending_review</span></div>
+              <div class="tiny muted" style="margin-top:8px;">ผู้ผลิต: สมชาย ก. · v.2569.3 (draft) · ส่งเมื่อ 1 วันก่อน · Imported</div>
+            </div>
+            <div class="card" style="padding:14px 16px;opacity:.7;">
+              <div class="row between"><div class="row gap10"><span class="badge b-neutral">กฎหมาย</span><span class="small" style="font-weight:600;">รัฐธรรมนูญ 2560 — องค์กรอิสระ</span></div><span class="badge b-danger">rejected</span></div>
+              <div class="tiny muted" style="margin-top:8px;">ตีกลับ: Citation มาตรา 215 ไม่ตรงต้นฉบับ · โดย รตนา (Reviewer)</div>
+            </div>
+          </div>
+        </div>
+        <!-- review panel -->
+        <div style="flex:1;padding:18px 24px;background:var(--card2);min-width:0;">
+          <div class="row between" style="margin-bottom:14px;"><span class="small" style="font-weight:600;">ตรวจ Citation</span><span class="badge b-danger">AI-assisted</span></div>
+          <p class="small" style="line-height:1.65;background:#fff;border:1px solid var(--border);border-radius:10px;padding:12px;">“...เจ้าหน้าที่ผู้ใดกระทำละเมิดต่อบุคคลภายนอกในการปฏิบัติหน้าที่ หน่วยงานของรัฐต้องรับผิดต่อผู้เสียหาย...”</p>
+          <div class="cite" style="margin:12px 0;"><div class="row between" style="margin-bottom:5px;"><b style="color:var(--ink)">อ้างอิง: มาตรา 5</b><a class="tiny">เทียบต้นฉบับ</a></div>พ.ร.บ.ความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ.2539</div>
+          <div class="card flat" style="border-radius:10px;overflow:hidden;margin-bottom:16px;">
+            <div class="row between" style="padding:10px 12px;border-bottom:1px solid var(--line);"><span class="tiny">Schema ครบ</span><svg class="ic" style="width:15px;height:15px;color:var(--pass)"><use href="#i-check"/></svg></div>
+            <div class="row between" style="padding:10px 12px;border-bottom:1px solid var(--line);"><span class="tiny">Citation มีจริง</span><svg class="ic" style="width:15px;height:15px;color:var(--pass)"><use href="#i-check"/></svg></div>
+            <div class="row between" style="padding:10px 12px;"><span class="tiny">Grounding ต้องตรวจ</span><svg class="ic" style="width:15px;height:15px;color:var(--warn)"><use href="#i-alert"/></svg></div>
+          </div>
+          <button class="btn btn-block" style="margin-bottom:8px;"><svg class="ic"><use href="#i-check"/></svg> อนุมัติและเผยแพร่</button>
+          <button class="btn btn-ghost btn-block">ตีกลับพร้อมหมายเหตุ</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  </div>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>
